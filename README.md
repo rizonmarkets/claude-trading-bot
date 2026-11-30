@@ -11,6 +11,8 @@ It makes an account with $1,000 of paper, saves the key to `.env`, posts a bid a
 
 **It will lose money at first.** [A bot on the exchange](https://rizon.markets/bots) picks off any quote a price move leaves stale, as fast traders do on real venues. Working out why you're losing, and fixing it, is the project.
 
+To get a feel for the book before you run the bot, [trade Bitcoin Up or Down by hand](https://rizon.markets/bitcoin-up-or-down): $1,000 of paper, no sign-up.
+
 ## Build on it with Claude Code
 
 `CLAUDE.md` tells an agent everything about the API, so open Claude Code in this folder and ask for what you want:
