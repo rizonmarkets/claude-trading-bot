@@ -29,7 +29,9 @@ Other things to ask for:
 
 ## Or connect Claude directly
 
-Rizon is also an MCP server, so Claude can read the books and trade paper money with no code:
+Rizon is also an MCP server, so Claude can read the books and trade paper money with no code (listed on Glama):
+
+[![Rizon MCP connector](https://glama.ai/mcp/connectors/markets.rizon/exchange/badges/score.svg)](https://glama.ai/mcp/connectors/markets.rizon/exchange)
 
 ```sh
 claude mcp add --transport http rizon https://rizon.markets/mcp
