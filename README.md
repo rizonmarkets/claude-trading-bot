@@ -3,7 +3,7 @@
 A starter trading bot for [Claude Code](https://claude.com/claude-code) and other coding agents: a small market maker on a live order book, with paper money, so a bad idea costs nothing. It trades on [Rizon](https://rizon.markets), a paper exchange with a public API. A key takes one call and there's no sign-up.
 
 ```sh
-git clone https://github.com/PlathsOven/claude-trading-bot && cd claude-trading-bot
+git clone https://github.com/rizonmarkets/claude-trading-bot && cd claude-trading-bot
 bun bot.ts
 ```
 
@@ -55,6 +55,6 @@ The top of `bot.ts` has what's worth changing first: `SIZE`, `WIDTH`, `SKEW_PER_
 
 - [How to build a trading bot with Claude Code](https://rizon.markets/learn/how-to-build-a-trading-bot-with-claude-code)
 - [A quant project for your resume](https://rizon.markets/learn/quant-project-for-resume)
-- [prediction-market-maker](https://github.com/PlathsOven/prediction-market-maker): the much larger bots that quote Rizon's own books
+- [prediction-market-maker](https://github.com/rizonmarkets/prediction-market-maker): the much larger bots that quote Rizon's own books
 
 MIT licensed.
