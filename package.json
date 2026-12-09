@@ -1,0 +1,16 @@
+{
+  "name": "claude-trading-bot",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "bun bot.ts",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "viem": "^2.58.10"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4",
+    "typescript": "^7.0.2"
+  }
+}
